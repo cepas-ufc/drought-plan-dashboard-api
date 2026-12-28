@@ -1,6 +1,6 @@
 module github.com/guiezz/dashboard-api
 
-go 1.25.5
+go 1.25.9
 
 require (
 	github.com/gin-contrib/cors v1.7.6
@@ -11,7 +11,7 @@ require (
 	github.com/swaggo/swag v1.16.6
 	github.com/xuri/excelize/v2 v2.9.1
 	golang.org/x/crypto v0.54.0
-	gonum.org/v1/gonum v0.17.0
+	gonum.org/v1/gonum v0.18.0
 	gorm.io/driver/postgres v1.6.3
 	gorm.io/driver/sqlite v1.6.0
 	gorm.io/gorm v1.31.2
